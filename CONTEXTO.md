@@ -20,6 +20,7 @@
 - Si no estás seguro de que algo exista en mi versión, dímelo. No lo inventes.
 
 ## 4. Estructura de carpetas
+```text
 digimon_admin/
 ├── main.py                 # punto de entrada (configura la página)
 ├── config.py               # lee la configuración desde .env
@@ -48,7 +49,7 @@ digimon_admin/
 │   │   │   ├── probar_orm.py    # Creación de tablas y prueba de inserción
 │   │   │   └── [..]
 └── tests/
-
+```
 
 ## 5. Modelo de datos
 | Tabla | Campos principales | Relaciones |
