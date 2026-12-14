@@ -34,32 +34,20 @@ digimon_admin/
 │   ├── database.py         # engine y sesiones
 │   ├── models.py           # modelos SQLAlchemy
 │   ├── repositories/       # acceso a datos (CRUD, búsquedas)
-│   ├── [__init__.py]
-│   │   │   ├── digimon_repository.py
-│   │   │   ├── usuario_repository.py
-│   │   │   └── configuracion_repository.py
+│   ├── components/         # Reusable UI components
+│   │   │   ├── [..]
+│   │   │   └── [..]
+│   │   │   ├── [..]
+│   │   │   └── [..]
 │   ├── services/           # lógica de negocio (login, importación API)
-│   │   ├── [__init__.py]
-│   │   ├── auth_service.py
-│   │   ├── importacion_service.py
-│   │   └── configuracion_service.py
+│   │   │   ├── [..]
+│   │   │   └── [..]
 │   ├── views/              # pantallas de Flet
-│   │   ├── [__init__.py]
-│   │   ├── login_view.py
-│   │   ├── registro_view.py
-│   │   ├── admin_view.py
-│   │   ├── usuario_view.py
-│   │   └── configuracion_view.py
-│   └── components/         # Reusable UI components
-│       ├── [__init__.py]
-│       ├── tabla_digimons.py
-│       ├── formulario_digimon.py
-│       ├── buscador.py
-│       ├── filtros.py
-│       └── menu_navegacion.py
+│   │   │   ├── [..]
+│   │   │   └── [..]
 ├── scripts/                # seed.py, crear_admin.py...
-│   ├── seed.py
-│   └── crear_admin.py
+│   │   │   ├── [..]
+│   │   │   └── [..]
 └── tests/
 
 
@@ -93,7 +81,7 @@ digimon_admin/
 - Errores abiertos: [No hay errores]
 
 ## 9. Siguiente tarea
-- [Fase 02: ]
+- [Fase 02: ORM y SQLite por Consola]
 
 ## 10. Código de referencia
 (Pega solo los archivos necesarios para la tarea, completos)
