@@ -5,7 +5,7 @@
 - Nombre: Panel de administración de Digimon
 - Objetivo: CRUD de digimones con búsqueda y login, con base de datos y ORM
 - Fase actual: [Fase 01 - Diseño con la IA]
-- Última actualización: [30/11/2026]
+- Última actualización: [14/12/2026]
 
 ## 2. Versiones (OBLIGATORIO RESPETAR)
 - Python: [3.14.10]
@@ -34,10 +34,32 @@ digimon_admin/
 │   ├── database.py         # engine y sesiones
 │   ├── models.py           # modelos SQLAlchemy
 │   ├── repositories/       # acceso a datos (CRUD, búsquedas)
+│   ├── [__init__.py]
+│   │   │   ├── digimon_repository.py
+│   │   │   ├── usuario_repository.py
+│   │   │   └── configuracion_repository.py
 │   ├── services/           # lógica de negocio (login, importación API)
+│   │   ├── [__init__.py]
+│   │   ├── auth_service.py
+│   │   ├── importacion_service.py
+│   │   └── configuracion_service.py
 │   ├── views/              # pantallas de Flet
+│   │   ├── [__init__.py]
+│   │   ├── login_view.py
+│   │   ├── registro_view.py
+│   │   ├── admin_view.py
+│   │   ├── usuario_view.py
+│   │   └── configuracion_view.py
 │   └── components/         # Reusable UI components
+│       ├── [__init__.py]
+│       ├── tabla_digimons.py
+│       ├── formulario_digimon.py
+│       ├── buscador.py
+│       ├── filtros.py
+│       └── menu_navegacion.py
 ├── scripts/                # seed.py, crear_admin.py...
+│   ├── seed.py
+│   └── crear_admin.py
 └── tests/
 
 
@@ -71,7 +93,7 @@ digimon_admin/
 - Errores abiertos: [No hay errores]
 
 ## 9. Siguiente tarea
-- [objetivo concreto de la próxima iteración]
+- [Fase 02: ]
 
 ## 10. Código de referencia
 (Pega solo los archivos necesarios para la tarea, completos)
