@@ -30,13 +30,12 @@ digimon_admin/
 ├── CONTEXTO.md             # contexto para la IA
 ├── BITACORA.md             # registro del trabajo con IA
 ├── README.md
+├── digimon.db              # base de datos de Digimons (no se sube a Git)
 ├── app/
 │   ├── database.py         # engine y sesiones
 │   ├── models.py           # modelos SQLAlchemy
 │   ├── repositories/       # acceso a datos (CRUD, búsquedas)
 │   ├── components/         # Reusable UI components
-│   │   │   ├── [..]
-│   │   │   └── [..]
 │   │   │   ├── [..]
 │   │   │   └── [..]
 │   ├── services/           # lógica de negocio (login, importación API)
@@ -46,7 +45,7 @@ digimon_admin/
 │   │   │   ├── [..]
 │   │   │   └── [..]
 ├── scripts/                # seed.py, crear_admin.py...
-│   │   │   ├── [..]
+│   │   │   ├── probar_orm.py    # Creación de tablas y prueba de inserción
 │   │   │   └── [..]
 └── tests/
 
