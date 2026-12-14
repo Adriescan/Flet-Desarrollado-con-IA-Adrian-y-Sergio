@@ -80,7 +80,7 @@ digimon_admin/
 - Errores abiertos: [No hay errores]
 
 ## 9. Siguiente tarea
-- [Fase 02: ORM y SQLite por Consola]
+- Fase 03: Esqueleto de la interfaz
 
 ## 10. Código de referencia
 (Pega solo los archivos necesarios para la tarea, completos)
