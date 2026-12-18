@@ -4,7 +4,7 @@
 ## 1. Proyecto
 - Nombre: Panel de administración de Digimon
 - Objetivo: CRUD de digimones con búsqueda y login, con base de datos y ORM
-- Fase actual: [Fase 02 - ORM y SQLite en consola]
+- Fase actual: [Fase 01 - Diseño con la IA]
 - Última actualización: [14/12/2026]
 
 ## 2. Versiones (OBLIGATORIO RESPETAR)
@@ -76,8 +76,8 @@ digimon_admin/
 - Credenciales siempre en .env (nunca en el código ni en el chat)
 
 ## 8. Estado actual
-- Hecho: [Creacion del ORM de Digimones y comprobacion de que funciona SQLite en consola]
-- Funciona: [SQLite en consola funciona]
+- Hecho: [Subida de estructura de carpetas a Github y creacion de hola mundo flet]
+- Funciona: [Holamundo de Flet funciona]
 - Errores abiertos: [No hay errores]
 
 ## 9. Siguiente tarea
