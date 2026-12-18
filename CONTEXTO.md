@@ -76,8 +76,8 @@ digimon_admin/
 - Credenciales siempre en .env (nunca en el código ni en el chat)
 
 ## 8. Estado actual
-- Hecho: [Subida de estructura de carpetas a Github y creacion de hola mundo flet]
-- Funciona: [Holamundo de Flet funciona]
+- Hecho: [Creacion del ORM de Digimones y comprobacion de que funciona SQLite en consola]
+- Funciona: [SQLite en consola funciona]
 - Errores abiertos: [No hay errores]
 
 ## 9. Siguiente tarea
