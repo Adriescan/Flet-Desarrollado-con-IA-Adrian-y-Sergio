@@ -4,7 +4,7 @@
 ## 1. Proyecto
 - Nombre: Panel de administración de Digimon
 - Objetivo: CRUD de digimones con búsqueda y login, con base de datos y ORM
-- Fase actual: [Fase 01 - Diseño con la IA]
+- Fase actual: [Fase 02 - ORM y SQLite en consola]
 - Última actualización: [14/12/2026]
 
 ## 2. Versiones (OBLIGATORIO RESPETAR)
