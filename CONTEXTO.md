@@ -4,8 +4,8 @@
 ## 1. Proyecto
 - Nombre: Panel de administración de Digimon
 - Objetivo: CRUD de digimones con búsqueda y login, con base de datos y ORM
-- Fase actual: [Fase 02 - ORM y SQLite en consola]
-- Última actualización: [14/12/2026]
+- Fase actual: [Fase 03 - Esqueleto de la interfaz]
+- Última actualización: [18/12/2026]
 
 ## 2. Versiones (OBLIGATORIO RESPETAR)
 - Python: [3.14.10]
@@ -31,24 +31,25 @@ digimon_admin/
 ├── CONTEXTO.md             # contexto para la IA
 ├── BITACORA.md             # registro del trabajo con IA
 ├── README.md
-├── digimon.db              # base de datos de Digimons (no se sube a Git)
+├── digimon.db              # base de datos (no se sube a Git)
 ├── app/
-│   ├── database.py         # engine y sesiones
-│   ├── models.py           # modelos SQLAlchemy
-│   ├── repositories/       # acceso a datos (CRUD, búsquedas)
-│   ├── components/         # Reusable UI components
-│   │   │   ├── [..]
-│   │   │   └── [..]
-│   ├── services/           # lógica de negocio (login, importación API)
-│   │   │   ├── [..]
-│   │   │   └── [..]
-│   ├── views/              # pantallas de Flet
-│   │   │   ├── [..]
-│   │   │   └── [..]
-├── scripts/                # seed.py, crear_admin.py...
-│   │   │   ├── probar_orm.py    # Creación de tablas y prueba de inserción
-│   │   │   └── [..]
-└── tests/
+│   ├── __init__.py          # define app como paquete de Python
+│   ├── database.py          # engine y sesiones
+│   ├── models.py            # modelos SQLAlchemy
+│   ├── repositories/        # acceso a datos (CRUD, búsquedas)
+│   ├── components/          # componentes reutilizables de la interfaz
+│   │   ├── __init__.py      # define components como paquete
+│   │   ├── area_contenido.py      # contenedor de la pantalla activa
+│   │   ├── barra_lateral.py       # menú lateral de navegación
+│   │   └── encabezado_seccion.py  # título y descripción de cada pantalla
+│   ├── services/            # lógica de negocio (login, importación API)
+│   └── views/               # pantallas de Flet
+│       ├── __init__.py      # define views como paquete
+│       ├── formulario_view.py    # pantalla de alta y edición de Digimons
+│       └── listado_view.py       # pantalla de listado y búsqueda
+├── scripts/                 # scripts auxiliares
+│   └── probar_orm.py        # creación de tablas y pruebas CRUD del ORM
+└── tests/                   # pruebas automatizadas
 ```
 
 ## 5. Modelo de datos
@@ -67,6 +68,7 @@ digimon_admin/
 
 ## 6. Decisiones tomadas
 - [14/12/2026] [Seleccion del modelo de datos para nuestra base de datos] - [Era necesario para la fase 1]
+- [18/12/2026] [Interfaz modular con barra lateral, área de contenido y vistas independientes] - [Facilitar la reutilización de componentes y el mantenimiento de la interfaz]
 - [fecha] [decisión] - [motivo]
 
 ## 7. Convenciones de código
@@ -76,12 +78,31 @@ digimon_admin/
 - Credenciales siempre en .env (nunca en el código ni en el chat)
 
 ## 8. Estado actual
-- Hecho: [Creacion del ORM de Digimone y comprobacion del funcionamiento SQLite en consola]
-- Funciona: [SQLite en consola funciona]
-- Errores abiertos: [No hay errores]
+- Hecho: Fases 00, 01, 02 y 03 completadas.
+  Modelos ORM, base de datos SQLite, pruebas CRUD por consola y esqueleto modular de la interfaz con Flet.
+- Funciona: Navegación entre las pantallas de listado y formulario.
+- Errores abiertos: No hay errores
 
 ## 9. Siguiente tarea
-- Fase 03: Esqueleto de la interfaz
+- Fase 04: Crud de Digimon
 
 ## 10. Código de referencia
-(Pega solo los archivos necesarios para la tarea, completos)
+- Archivos de referencia para la Fase 04 - CRUD de Digimon:
+
+    app/models.py: modelos ORM y relaciones entre tablas.
+
+    app/database.py: conexión a SQLite y gestión de sesiones.
+
+    scripts/probar_orm.py: ejemplos de consultas y operaciones CRUD mediante SQLAlchemy.
+
+    main.py: configuración de la página y navegación entre pantallas.
+
+    app/views/listado_view.py: esqueleto de la pantalla de listado y búsqueda.
+
+    app/views/formulario_view.py: esqueleto de la pantalla de alta y edición.
+
+    app/components/area_contenido.py: gestión de la pantalla activa.
+
+    app/components/barra_lateral.py: navegación entre secciones.
+    
+    app/components/encabezado_seccion.py: cabecera reutilizable de las pantallas.
